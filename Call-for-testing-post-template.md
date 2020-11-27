@@ -15,7 +15,7 @@ I would like to announce a call of testing for the (5.3 version of the) unoffici
 
 or, in a terminal: 
 
-    sudo snap install --classic nano
+    sudo snap install --classic --beta nano
 
 ## What to test
 * Can you properly launch the application?
